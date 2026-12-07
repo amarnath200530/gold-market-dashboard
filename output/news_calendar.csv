@@ -1,4 +1,9 @@
 date_utc,time_utc,event,impact,currency
-2026.12.04,13:30,Average Hourly Earnings m/m,High,USD
-2026.12.04,13:30,Non-Farm Employment Change,High,USD
-2026.12.04,13:30,Unemployment Rate,High,USD
+2026.12.09,19:00,Federal Funds Rate,High,USD
+2026.12.09,19:00,FOMC Economic Projections,High,USD
+2026.12.09,19:00,FOMC Statement,High,USD
+2026.12.09,19:30,FOMC Press Conference,High,USD
+2026.12.10,13:30,Core CPI m/m,High,USD
+2026.12.10,13:30,Core CPI y/y,High,USD
+2026.12.10,13:30,CPI m/m,High,USD
+2026.12.10,13:30,CPI y/y,High,USD
