@@ -1,9 +1,5 @@
 date_utc,time_utc,event,impact,currency
-2026.12.09,19:00,Federal Funds Rate,High,USD
-2026.12.09,19:00,FOMC Economic Projections,High,USD
-2026.12.09,19:00,FOMC Statement,High,USD
-2026.12.09,19:30,FOMC Press Conference,High,USD
-2026.12.10,13:30,Core CPI m/m,High,USD
-2026.12.10,13:30,Core CPI y/y,High,USD
-2026.12.10,13:30,CPI m/m,High,USD
-2026.12.10,13:30,CPI y/y,High,USD
+2026.12.15,13:30,Core PPI m/m,High,USD
+2026.12.15,13:30,PPI m/m,High,USD
+2026.12.16,13:30,Core Retail Sales m/m,High,USD
+2026.12.16,13:30,Retail Sales m/m,High,USD
