@@ -1,6 +1,6 @@
 # Gold Market Dashboard
 
-_Last updated: 2026-12-24 23:47:02.356246+00:00 UTC_
+_Last updated: 2026-12-24 23:50:09.514261+00:00 UTC_
 
 ## US Real Interest Rates
 
