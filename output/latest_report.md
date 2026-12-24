@@ -1,6 +1,6 @@
 # Gold Market Dashboard
 
-_Last updated: 2026-12-24 19:16:21.884442+00:00 UTC_
+_Last updated: 2026-12-24 22:40:54.623782+00:00 UTC_
 
 ## US Real Interest Rates
 
@@ -10,7 +10,7 @@ _Last updated: 2026-12-24 19:16:21.884442+00:00 UTC_
 ## Inflation Expectations
 
 - **10Y Breakeven Inflation:** 2.17%
-- **5Y Breakeven Inflation:** 2.18%
+- **5Y Breakeven Inflation:** 2.16%
 
 ## US Dollar Index (DXY)
 
@@ -54,7 +54,7 @@ No free real-time API available. Check manually:
 | Factor | Value | Score | Reading |
 |---|---|---|---|
 | Real yields (1M chg) | +0.09 | +0 | Real yields flat |
-| 10Y breakeven (1M chg) | +0.04 | +0 | Inflation expectations stable |
+| 10Y breakeven (1M chg) | +0.05 | +0 | Inflation expectations stable |
 | DXY (1M % chg) | +2.31% | -1 | Dollar strengthening |
 | VIX | 14.82 | +0 | No significant fear |
 
