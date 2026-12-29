@@ -1,6 +1,6 @@
 # Gold Market Dashboard
 
-_Last updated: 2026-12-29 06:29:40.513580+00:00 UTC_
+_Last updated: 2026-12-29 06:32:48.777681+00:00 UTC_
 
 ## US Real Interest Rates
 
@@ -14,14 +14,14 @@ _Last updated: 2026-12-29 06:29:40.513580+00:00 UTC_
 
 ## US Dollar Index (DXY)
 
-- **DXY Latest:** 106.45
+- **DXY Latest:** 106.46
 - **1-Month Change:** 1.98%
 
 ## Safe-Haven Demand Proxy (VIX & Gold)
 
 - **VIX Latest:** 15.43
-- **Gold Spot (Futures):** $3631.10
-- **1-Month Change:** -0.95%
+- **Gold Spot (Futures):** $3629.70
+- **1-Month Change:** -0.98%
 
 ## Fed Policy Expectations
 
